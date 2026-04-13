@@ -67,8 +67,8 @@
 
 <p align="center">
   <a href="mailto:vigneswaran2830s@gmail.com">📧 Email</a> |
-  <a href="https://www.linkedin.com/">💼 LinkedIn</a> |
-  <a href="https://github.com/YOUR_USERNAME">🐙 GitHub</a>
+  <a href="https://linkedin.com/in/vigneshwaran2830s">💼 LinkedIn</a> |
+  <a href="https://github.com/vignes2006waran">🐙 GitHub</a>
 </p>
 
 ---
