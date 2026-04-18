@@ -42,8 +42,7 @@
 
 #### 💻 Languages
 <p>
-<img height="45" width="45" src="https://img.icons8.com/color/48/000000/python.png" title="Python"/>
-<img height="45" width="45" src="https://img.icons8.com/color/48/000000/c-programming.png" title="C"/>
+<img height="45" width="45" src="https://img.icons8.com/color/48/000000/python.png" title="Python"/> <img height="45" width="45" src="https://img.icons8.com/color/48/000000/c-programming.png" title="C"/>
 <img height="45" width="45" src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" title="Java"/>
 <img height="45" width="45" src="https://img.icons8.com/color/48/000000/javascript.png" title="JavaScript"/>
 <img height="45" width="45" src="https://img.icons8.com/color/48/000000/html-5.png" title="HTML5"/>
